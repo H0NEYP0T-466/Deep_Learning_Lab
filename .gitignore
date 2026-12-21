@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.directory
+TASKS/_build/pdf_assets/
+TASKS/_build/combined_manuals.html
