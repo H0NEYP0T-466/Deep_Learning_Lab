@@ -17,7 +17,7 @@
   <img alt="Open Source Love" src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red?style=for-the-badge">
 </p>
 
-🧠 Deep Learning Lab — Fall 2026 (BSCS 7th sem, LGU). Lab Tasks 01–12 cover TensorFlow/Keras basics, MLPs and forward propagation, MNIST and Fashion-MNIST CNNs, binary and multi-class classification, EDA, pre-processing, augmentation and a RAG chatbot. Every task ships an executed notebook (Kaggle or Colab), its outputs archive and a Word manual 📚
+🧠 Deep Learning Lab — Lab Tasks 01–12: TensorFlow/Keras basics, MLPs and forward propagation, MNIST and Fashion-MNIST CNNs, binary and multi-class classification, EDA, pre-processing, augmentation and a RAG chatbot. Every task ships an executed notebook (Kaggle or Colab), its outputs archive and a Word manual 📚
 
 ## 🔗 Links
 
@@ -190,3 +190,7 @@ This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
 ### Optional and task-specific packages
 
 Datasets ship with scikit-learn/Keras/seaborn or download at run time (MNIST, Fashion-MNIST, Titanic, all-MiniLM-L6-v2, Qwen2.5-0.5B-Instruct); no private data or credentials are stored in this repository.
+
+---
+
+<p align="center">Made with ❤️ by <a href="https://github.com/H0NEYP0T-466">honeypot</a></p>
