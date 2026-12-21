@@ -1,0 +1,3 @@
+learning_rate,epochs,learned_weight,learned_bias,prediction_12.5km,final_mse
+0.01,2000,30.0014,49.99,425.01,2.1e-05
+0.001,2000,32.7903,30.5744,440.45,80.9389

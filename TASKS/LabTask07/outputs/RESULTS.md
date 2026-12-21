@@ -1,0 +1,22 @@
+# RESULTS — Lab Task 07: Image Classification with a CNN on Fashion-MNIST
+
+- **a_train_samples**: 60000
+- **a_test_samples**: 10000
+- **a_cnn_params**: 220234
+- **b_cnn_test_accuracy**: 0.9034
+- **b_cnn_test_loss**: 0.2695
+- **b_cnn_params**: 220234
+- **b_cnn_train_time**: 150.4
+- **b_cnn_final_val_acc**: 0.9123
+- **b_mlp_test_accuracy**: 0.8621
+- **b_mlp_test_loss**: 0.3859
+- **b_mlp_params**: 101770
+- **b_mlp_train_time**: 9.0
+- **b_mlp_final_val_acc**: 0.8703
+- **c_most_confused_pair**: T-shirt/top <-> Shirt
+- **c_most_confused_total**: 203
+- **c_most_confused_forward**: 79
+- **c_most_confused_reverse**: 124
+- **c_second_confused_pair**: Pullover <-> Shirt
+- **c_second_confused_total**: 139
+- **c_test_accuracy**: 0.9034

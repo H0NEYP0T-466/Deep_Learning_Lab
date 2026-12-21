@@ -1,0 +1,5 @@
+layer,calculation,hand_parameters,model_summary_parameters,match
+dense_128,784*128 + 128,100480,100480,True
+dense_64,128*64 + 64,8256,8256,True
+dense_10,64*10 + 10,650,650,True
+TOTAL,sum of the three layers,109386,109386,True

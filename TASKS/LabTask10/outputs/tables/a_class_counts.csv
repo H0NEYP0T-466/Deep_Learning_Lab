@@ -1,0 +1,4 @@
+dataset,class_0_normal,class_1_fraud,total
+full,897,103,1000
+train,718,82,800
+test,179,21,200

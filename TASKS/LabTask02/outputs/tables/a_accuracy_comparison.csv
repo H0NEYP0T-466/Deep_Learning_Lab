@@ -1,0 +1,4 @@
+model,architecture,parameters,train_accuracy,test_accuracy
+Single neuron,"Dense(1, sigmoid)",3,0.8525,0.86
+MLP,"Dense(16, relu) -> Dense(1, sigmoid)",65,0.9825,0.98
+Linear-only MLP,"Dense(16) -> Dense(1, sigmoid)",65,0.85,0.85

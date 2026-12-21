@@ -1,0 +1,6 @@
+no,finding,action_for_task09
+1,age has 177 missing values (19.9%),Fill missing age with the median in Task 09 (robust to the skewed distribution).
+2,deck has 688 missing values (77.2%),Drop the deck column in Task 09 — too sparse to use.
+3,embarked has 2 missing values,Fill the two missing embarked values with the mode ('S') in Task 09.
+4,107 duplicate rows found,Remove duplicate rows before splitting in Task 09.
+5,fare is right-skewed with 116 outliers above the IQR upper fence (Rs-style long tail; Q3 + 1.5*IQR = 65.63),"Cap fare outliers at the IQR bounds in Task 09, then build family_size and scale."

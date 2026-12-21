@@ -1,0 +1,37 @@
+# RESULTS — Lab Task 04: Binary Classification (Breast Cancer)
+
+- **a_total_samples**: 569
+- **a_malignant_count**: 212
+- **a_benign_count**: 357
+- **a_malignant_pct**: 37.26
+- **a_benign_pct**: 62.74
+- **a_features**: 30
+- **a_train_samples**: 455
+- **a_test_samples**: 114
+- **a_train_malignant**: 170
+- **a_test_malignant**: 42
+- **b_epochs**: 30
+- **b_batch_size**: 32
+- **b_params**: 1537
+- **b_final_train_loss**: 0.0339
+- **b_final_val_loss**: 0.1107
+- **b_final_train_acc**: 0.9945
+- **b_final_val_acc**: 0.9451
+- **c_th5_tn**: 72
+- **c_th5_fp**: 0
+- **c_th5_fn**: 3
+- **c_th5_tp**: 39
+- **c_th5_accuracy**: 0.9737
+- **c_th5_malignant_recall**: 0.9286
+- **c_th5_malignant_precision**: 1.0
+- **c_th5_malignant_f1**: 0.963
+- **c_th5_benign_recall**: 1.0
+- **c_th3_tn**: 71
+- **c_th3_fp**: 1
+- **c_th3_fn**: 2
+- **c_th3_tp**: 40
+- **c_th3_accuracy**: 0.9737
+- **c_th3_malignant_recall**: 0.9524
+- **c_th3_malignant_precision**: 0.9756
+- **c_th3_malignant_f1**: 0.9639
+- **c_th3_benign_recall**: 0.9861

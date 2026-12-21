@@ -1,0 +1,22 @@
+SYSTEM:
+You are the LGU student assistant. Answer the question using ONLY the context below.
+If the answer is not in the context, say: "Sorry, I don't have that information in the student handbook."
+Keep the answer short and clear, and mention the source section in brackets, e.g. (Source: Attendance Policy).
+
+USER TEMPLATE:
+CONTEXT:
+[Source: Attendance Policy]
+Attendance Policy: Students must maintain at least 75% attendance in every course to sit the final examination. A student whose attendance falls below 75% receives an SA (short attendance) grade and is not allowed to take the final exam. Medical leave is accepted only with a certificate from a regis
+
+[Source: Grading System]
+C (65-69%) = 2.0, D (50-64%) = 1.0 and F (below 50%) = 0.0. Course marks are divided into quizzes 10%, assignments 10%, midterm 30% and final exam 50%. Students with a CGPA below 2.0 are placed on academic probation.
+
+Fee Deadlines: Semester tuition fees must be paid within the first two weeks of th
+
+[Source: Hostel Timings]
+ce if no other student has reserved the book.
+
+Hostel Timings: Hostel gates close at 10:30 PM on weekdays and 11:30 PM on weekends. Students must sign the attendance register at the warden's desk before 10:00 PM. Overnight leave requires a written request approved by the warden at least one day in a
+
+QUESTION: What is the minimum attendance required?
+ANSWER:

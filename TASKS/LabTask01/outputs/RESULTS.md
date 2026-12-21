@@ -1,0 +1,21 @@
+# RESULTS — Lab Task 01: TensorFlow and Keras Basics
+
+- **a_distance_shape**: (10,)
+- **a_fare_shape**: (10,)
+- **a_dtype**: float32
+- **a_reshaped_distance_shape**: (10, 1)
+- **a_reshaped_fare_shape**: (10, 1)
+- **a_fares**: [80.0, 110.0, 140.0, 170.0, 200.0, 230.0, 260.0, 290.0, 320.0, 350.0]
+- **b_weight**: 30.0014
+- **b_bias**: 49.99
+- **b_final_loss**: 2.1417206880869344e-05
+- **b_epochs**: 2000
+- **b_optimizer**: SGD(lr=0.01)
+- **b_loss_epoch_1**: 50160.58203125
+- **c_prediction_12_5**: 425.01
+- **c_true_fare_12_5**: 425.0
+- **c_abs_error_12_5**: 0.01
+- **c_lr001_weight**: 32.7903
+- **c_lr001_bias**: 30.5744
+- **c_lr001_prediction_12_5**: 440.45
+- **c_lr001_final_loss**: 80.9388656616211

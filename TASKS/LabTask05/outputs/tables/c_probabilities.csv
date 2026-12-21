@@ -1,0 +1,4 @@
+test_index,true_class,p_class_0,p_class_1,p_class_2,predicted_class,predicted_label,correct
+0,0,0.9999,0.0001,0.0,0,class_0,True
+1,2,0.0048,0.5714,0.4237,1,class_1,False
+2,0,0.9937,0.0056,0.0007,0,class_0,True

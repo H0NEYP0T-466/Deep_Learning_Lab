@@ -1,0 +1,6 @@
+test_index,true_label,predicted_label,confidence
+12,Sneaker,Sandal,0.5624
+17,Coat,Shirt,0.6451
+23,Ankle boot,Sandal,1.0
+25,Coat,Pullover,0.645
+29,Dress,Coat,0.4873

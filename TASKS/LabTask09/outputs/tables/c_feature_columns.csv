@@ -1,0 +1,12 @@
+feature
+pclass
+age
+sibsp
+parch
+fare
+family_size
+sex_female
+sex_male
+embarked_C
+embarked_Q
+embarked_S

@@ -1,0 +1,3 @@
+split,rows,columns
+X_train,627,11
+X_test,157,11

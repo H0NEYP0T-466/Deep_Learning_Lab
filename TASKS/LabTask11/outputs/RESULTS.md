@@ -1,0 +1,26 @@
+# RESULTS — Lab Task 11: RAG Part 1 — Chunking, Embeddings and Retrieval
+
+- **handbook_chars**: 2882
+- **handbook_rules**: 10
+- **a_num_chunks**: 12
+- **a_chunk_size**: 300
+- **a_overlap**: 50
+- **a_chunk_len_min**: 132
+- **a_chunk_len_max**: 300
+- **b_embedding_dim**: 384
+- **b_q1_top_chunk**: 0
+- **b_q1_top_source**: Attendance Policy
+- **b_q1_top_score**: 0.5791
+- **b_q2_top_chunk**: 4
+- **b_q2_top_source**: Library Hours
+- **b_q2_top_score**: 0.7309
+- **b_q3_top_chunk**: 3
+- **b_q3_top_source**: Fee Deadlines
+- **b_q3_top_score**: 0.6112
+- **c_index_vectors**: 12
+- **c_query**: What is the minimum attendance required?
+- **c_top1_chunk**: 0
+- **c_top1_score**: 0.5791
+- **c_top1_source**: Attendance Policy
+- **c_top1_has_answer**: True
+- **c_top3_sources**: ['Attendance Policy', 'Grading System', 'Hostel Timings']

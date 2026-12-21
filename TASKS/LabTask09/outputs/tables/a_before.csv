@@ -1,0 +1,8 @@
+metric,before
+rows,891
+columns,15
+duplicate_rows,107
+total_missing_cells,869
+age_missing,177
+embarked_missing,2
+deck_missing,688

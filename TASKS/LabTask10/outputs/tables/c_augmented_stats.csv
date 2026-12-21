@@ -1,0 +1,10 @@
+version,mean_pixel,min_pixel,max_pixel
+original,0.3814,0.0,1.0
+augmented_1,0.3967,0.0,0.9271
+augmented_2,0.4076,0.0,0.9608
+augmented_3,0.3575,0.0,0.9421
+augmented_4,0.4047,0.0,0.9683
+augmented_5,0.3543,0.0,0.9348
+augmented_6,0.3825,0.0,0.9197
+augmented_7,0.4447,0.0,0.9625
+augmented_8,0.4229,0.0,0.976

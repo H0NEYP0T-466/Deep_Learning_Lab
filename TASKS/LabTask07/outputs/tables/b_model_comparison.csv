@@ -1,0 +1,3 @@
+model,architecture,parameters,epochs,test_accuracy,test_loss,train_time_sec
+CNN,"2x(Conv2D+MaxPool) -> Flatten -> Dense(64, relu) -> Dense(10, softmax)",220234,5,0.9034,0.2695,150.4
+MLP,"Flatten -> Dense(128, relu) -> Dense(10, softmax)",101770,5,0.8621,0.3859,9.0

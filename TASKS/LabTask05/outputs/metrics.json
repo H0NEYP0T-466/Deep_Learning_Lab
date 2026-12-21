@@ -1,0 +1,44 @@
+{
+  "a_samples": 178,
+  "a_features": 13,
+  "a_classes": 3,
+  "a_class_counts": [
+    59,
+    71,
+    48
+  ],
+  "a_train_samples": 142,
+  "a_test_samples": 36,
+  "b_dense_16_params": 224,
+  "b_dense_3_params": 51,
+  "b_hand_total_params": 275,
+  "b_model_total_params": 275,
+  "b_params_match": true,
+  "c_epochs": 100,
+  "c_batch_size": 16,
+  "c_test_accuracy": 0.9722,
+  "c_test_loss": 0.0672,
+  "c_final_train_acc": 1.0,
+  "c_final_val_acc": 1.0,
+  "c_sample0_probs": [
+    0.9999,
+    0.0001,
+    0.0
+  ],
+  "c_sample0_true": 0,
+  "c_sample0_pred": 0,
+  "c_sample1_probs": [
+    0.0048,
+    0.5714,
+    0.4237
+  ],
+  "c_sample1_true": 2,
+  "c_sample1_pred": 1,
+  "c_sample2_probs": [
+    0.9937,
+    0.0056,
+    0.0007
+  ],
+  "c_sample2_true": 0,
+  "c_sample2_pred": 0
+}
