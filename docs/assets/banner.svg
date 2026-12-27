@@ -1,65 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" width="1440" height="420" role="img" aria-labelledby="title desc">
-<title id="title">Deep Learning Lab · Executed notebooks and experiments</title><desc id="desc">An illustrated open lab notebook with handwritten forward-propagation calculations, a convolution and pooling example based on the lab topics, a two-moons nonlinear decision boundary and a document retrieval diagram. Graphs are conceptual illustrations rather than reported measurements.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Deep Learning Lab</title><desc id="desc">Two luminous crescent-shaped particle streams weave into a single folded translucent surface, an artistic reference to the lab's nonlinear two-moons learning experiment rather than a data plot.</desc>
 <defs>
-<pattern id="papergrid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#b9d1ce" stroke-width=".7"/></pattern>
-<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffcf0"/><stop offset="1" stop-color="#f3efdf"/></linearGradient>
-<linearGradient id="spine"><stop stop-color="#b1a18a" stop-opacity=".2"/><stop offset=".5" stop-color="#aa9f8a" stop-opacity=".8"/><stop offset="1" stop-color="#b1a18a" stop-opacity=".2"/></linearGradient>
+<radialGradient id="background" cx="34%" cy="53%" r="81%"><stop stop-color="#32264d"/><stop offset=".43" stop-color="#181d35"/><stop offset=".83" stop-color="#121925"/><stop offset="1" stop-color="#0c1520"/></radialGradient>
+<linearGradient id="silk" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#efd4ff" stop-opacity=".82"/><stop offset=".34" stop-color="#ad96e0" stop-opacity=".35"/><stop offset=".61" stop-color="#5e93b8" stop-opacity=".22"/><stop offset="1" stop-color="#8af4cb" stop-opacity=".8"/></linearGradient>
+<linearGradient id="lav" x2="1" y2=".8"><stop stop-color="#fbebff"/><stop offset=".28" stop-color="#bfa5ff"/><stop offset=".75" stop-color="#725bbb"/><stop offset="1" stop-color="#4b5880"/></linearGradient>
+<linearGradient id="mint" x2="1" y2="1"><stop stop-color="#aafbe0"/><stop offset=".35" stop-color="#61dabb"/><stop offset=".75" stop-color="#2d827b"/><stop offset="1" stop-color="#184d62"/></linearGradient>
+<radialGradient id="mist"><stop stop-color="#b19af6" stop-opacity=".34"/><stop offset="1" stop-color="#b19af6" stop-opacity="0"/></radialGradient>
+<radialGradient id="pointA"><stop stop-color="#fff9ff"/><stop offset=".55" stop-color="#c3aafa"/><stop offset="1" stop-color="#a18be5" stop-opacity="0"/></radialGradient>
+<radialGradient id="pointB"><stop stop-color="#edfff4"/><stop offset=".55" stop-color="#80ead0"/><stop offset="1" stop-color="#52bfa6" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1440" height="420" rx="22" fill="#3c394c"/>
-<!-- Open, bound research notebook; not the same dark hero pattern -->
-<path d="M32 39Q361 1 720 39q359-38 688 0v345q-329-27-688 8Q360 357 32 384Z" fill="#211e2e" opacity=".65"/>
-<path d="M48 24Q384 0 720 31v359Q384 356 48 381Z" fill="url(#paper)" stroke="#bfb59e" stroke-width="2"/>
-<path d="M720 31Q1056 0 1392 24v357q-336-25-672 9Z" fill="url(#paper)" stroke="#bfb59e" stroke-width="2"/>
-<path d="M707 31Q720 35 733 31v356q-13 5-26 0Z" fill="url(#spine)"/>
-<path d="M48 120H705V349H48ZM735 120h657v229H735Z" fill="url(#papergrid)" opacity=".72"/>
-<g font-family="system-ui,Arial,sans-serif" fill="#29253b">
-<text x="720" y="81" font-weight="900" font-size="54" letter-spacing="-1.5" text-anchor="middle">Deep Learning Lab</text>
-<text x="720" y="111" font-size="17" font-weight="720" text-anchor="middle" fill="#635589" letter-spacing="2.2">12 EXECUTED TASKS · TENSORFLOW &amp; KERAS · KAGGLE / COLAB</text>
-<!-- left notebook: grounded forward pass and convolution -->
-<g transform="translate(78 143)">
- <text x="0" y="15" font-size="17" font-weight="800" fill="#4e5171">01 · FORWARD PROPAGATION</text>
- <g transform="translate(26 35)" stroke="#988eb4" stroke-width="1.7" fill="none"><path d="M0 31l84-26M0 31l84 48M0 105l84-100M0 105l84-26M84 5l84 63M84 79l84-11"/></g>
- <g fill="#7971b6" stroke="#514b91" stroke-width="1.4"><circle cx="26" cy="66" r="15"/><circle cx="26" cy="140" r="15"/></g>
- <g fill="#ad9bd4" stroke="#6652a1" stroke-width="1.4"><circle cx="110" cy="40" r="17"/><circle cx="110" cy="114" r="17"/></g>
- <circle cx="194" cy="103" r="20" fill="#54a890" stroke="#366e62" stroke-width="2"/>
- <text x="26" y="70" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">x₁</text><text x="26" y="144" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">x₂</text><text x="110" y="44" text-anchor="middle" font-size="11" fill="#fff">h₁</text><text x="110" y="118" text-anchor="middle" font-size="11" fill="#fff">h₂</text><text x="194" y="108" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">ŷ</text>
- <path d="M0 174h219" stroke="#998eb8" stroke-width="1.3" stroke-dasharray="4 3"/>
- <text x="0" y="194" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#5c5284">z = Wx + b</text><text x="0" y="219" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#5c5284">a = σ(z)</text>
+<rect width="1200" height="300" rx="20" fill="url(#background)"/><ellipse cx="375" cy="150" rx="360" ry="169" fill="url(#mist)"/>
+<!-- A folded translucent surface and two crescent streams are one sculptural motif -->
+<g transform="translate(4 -4)">
+<path d="M62 234C155 307 318 245 366 166S456 38 587 64c-70 4-136 60-178 150S170 306 62 234Z" fill="#203e53" opacity=".7"/>
+<path d="M77 219C123 272 211 270 270 232C322 199 319 135 382 100C443 65 520 44 584 81C513 41 428 127 418 174C397 271 213 299 77 219Z" fill="url(#silk)" stroke="#a9d5e7" stroke-opacity=".45"/>
+<path d="M60 194C106 245 187 240 241 200C312 148 330 91 396 72C461 53 526 70 561 113C528 66 460 40 385 59C316 76 283 144 242 187C185 247 107 244 60 194Z" fill="#a595df" opacity=".24"/>
+<g fill="none" stroke="#d5cdfa" stroke-opacity=".35" stroke-width="1.3">
+<path d="M77 219C174 286 335 266 373 151S506 39 584 81"/>
+<path d="M90 231C181 285 333 270 384 152S504 60 572 84"/>
+<path d="M106 245C199 291 349 263 395 152S511 66 558 86"/>
+<path d="M124 254C229 294 355 259 403 156S512 75 540 92"/>
+<path d="M145 262C251 294 360 248 410 162S507 87 523 99"/>
+<path d="M171 266C270 288 373 249 417 170S497 100 507 109"/>
+<path d="M213 270C291 280 381 241 419 184S484 114 493 122"/>
+<path d="M248 267C325 268 390 226 417 201"/>
+<path d="M273 227q23 43 54 34M297 198q29 48 65 43M319 166q29 48 59 44M343 140q28 49 53 36M372 111q21 47 42 43M404 88q12 37 28 38M447 71q1 31 16 33M486 62q-2 26 7 31M525 65q-3 15 2 21" stroke="#b8e9e3" stroke-opacity=".35"/>
 </g>
-<g transform="translate(348 143)">
- <text x="0" y="15" font-size="17" font-weight="850" fill="#4e5171">02 · CONVOLUTION &amp; POOLING</text>
- <g transform="translate(8 41)" stroke="#758b9c" stroke-width="1.2">
-  <rect width="128" height="128" fill="#e5ebe4"/><path d="M32 0v128M64 0v128M96 0v128M0 32h128M0 64h128M0 96h128"/><rect x="32" y="32" width="64" height="64" fill="#d4b6e8" fill-opacity=".7" stroke="#7b4f9a" stroke-width="3"/>
-  <g fill="#54606e" text-anchor="middle" stroke="none" font-family="ui-monospace,monospace" font-size="12"><text x="16" y="20">1</text><text x="48" y="20">2</text><text x="80" y="20">0</text><text x="112" y="20">3</text><text x="16" y="52">6</text><text x="48" y="52">2</text><text x="80" y="52">5</text><text x="112" y="52">1</text><text x="16" y="84">4</text><text x="48" y="84">8</text><text x="80" y="84">9</text><text x="112" y="84">5</text><text x="16" y="116">0</text><text x="48" y="116">4</text><text x="80" y="116">3</text><text x="112" y="116">7</text></g>
- </g>
- <path d="M147 105h66m-9-7 9 7-9 7" fill="none" stroke="#7b4f9a" stroke-width="2.5" stroke-linejoin="round"/>
- <g transform="translate(228 75)"><rect width="68" height="68" fill="#e7f0df" stroke="#558c70" stroke-width="2"/><path d="M34 0v68M0 34h68" stroke="#558c70"/><g text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#2e674e"><text x="17" y="23">6</text><text x="51" y="23">5</text><text x="17" y="57">8</text><text x="51" y="57">9</text></g></g>
- <text x="9" y="190" font-size="13" font-weight="750" fill="#555e70">INPUT WINDOW</text><text x="228" y="163" font-size="13" font-weight="750" fill="#397258">MAX POOL</text>
- <text x="0" y="217" fill="#685780" font-family="Georgia,serif" font-size="17" font-style="italic">Hand calculation ↔ TensorFlow</text>
+<!-- Crescent one, articulated luminous strands and individually placed particles -->
+<path d="M100 177C99 87 190 30 275 48S401 119 372 171C379 112 304 61 231 77S113 138 100 177Z" fill="url(#lav)" opacity=".82"/>
+<path d="M95 172C94 99 169 42 241 50c83 9 140 61 135 108" fill="none" stroke="#eedcff" stroke-width="2" stroke-linecap="round"/>
+<path d="M107 164C122 96 185 61 241 69c64 8 109 33 126 74" fill="none" stroke="#d9c4fd" stroke-opacity=".65" stroke-width="1.4"/>
+<g fill="url(#pointA)">
+<circle cx="111" cy="151" r="11"/><circle cx="124" cy="119" r="10"/><circle cx="147" cy="95" r="9"/><circle cx="175" cy="77" r="10"/><circle cx="204" cy="65" r="11"/><circle cx="235" cy="63" r="9"/><circle cx="269" cy="70" r="11"/><circle cx="299" cy="82" r="10"/><circle cx="328" cy="100" r="11"/><circle cx="351" cy="122" r="8"/><circle cx="369" cy="148" r="10"/>
+<circle cx="92" cy="134" r="5"/><circle cx="136" cy="66" r="5"/><circle cx="188" cy="45" r="6"/><circle cx="230" cy="38" r="4"/><circle cx="289" cy="53" r="5"/><circle cx="337" cy="76" r="6"/><circle cx="384" cy="124" r="5"/>
 </g>
-<!-- right notebook: conceptual two moon plot and retrieval -->
-<g transform="translate(752 140)">
- <text x="0" y="18" font-size="17" font-weight="850" fill="#4e5171">03 · TWO-MOONS BOUNDARY</text>
- <g transform="translate(7 38)">
- <rect width="282" height="166" rx="4" fill="#fffdf3" stroke="#c1beb4"/>
- <path d="M23 10v135h245" fill="none" stroke="#817e8a" stroke-width="1.5"/>
- <path d="M27 113Q45 18 108 26t51 66q1 34 29 29 42-6 78-68" fill="none" stroke="#7852a2" stroke-width="2.4" stroke-dasharray="5 4"/>
- <g fill="#8170bc"><circle cx="38" cy="99" r="4.5"/><circle cx="49" cy="81" r="4.5"/><circle cx="57" cy="64" r="4.5"/><circle cx="71" cy="50" r="4.5"/><circle cx="89" cy="43" r="4.5"/><circle cx="108" cy="41" r="4.5"/><circle cx="123" cy="49" r="4.5"/><circle cx="134" cy="67" r="4.5"/><circle cx="143" cy="85" r="4.5"/></g>
- <g fill="#2b9c79"><circle cx="113" cy="101" r="4.5"/><circle cx="128" cy="113" r="4.5"/><circle cx="147" cy="128" r="4.5"/><circle cx="169" cy="135" r="4.5"/><circle cx="192" cy="129" r="4.5"/><circle cx="212" cy="117" r="4.5"/><circle cx="228" cy="102" r="4.5"/><circle cx="242" cy="83" r="4.5"/></g>
- </g><text x="7" y="226" font-size="13" fill="#74658c" font-style="italic">Two moons · conceptual illustration</text>
+<!-- Crescent two, complementing the first in the same intertwined sculpture -->
+<path d="M258 146C279 229 365 260 443 231S547 143 515 93C541 170 459 216 390 202S295 176 258 146Z" fill="url(#mint)" opacity=".85"/>
+<path d="M256 148C283 230 370 253 442 224c58-24 89-71 78-130" fill="none" stroke="#bafce4" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M278 154C305 208 373 230 435 209c53-17 78-55 80-89" fill="none" stroke="#c9ffee" stroke-opacity=".57" stroke-width="1.4"/>
+<g fill="url(#pointB)">
+<circle cx="274" cy="169" r="11"/><circle cx="293" cy="191" r="10"/><circle cx="325" cy="211" r="9"/><circle cx="357" cy="224" r="10"/><circle cx="391" cy="230" r="11"/><circle cx="425" cy="227" r="10"/><circle cx="456" cy="215" r="11"/><circle cx="480" cy="198" r="10"/><circle cx="500" cy="173" r="11"/><circle cx="514" cy="142" r="8"/><circle cx="517" cy="111" r="10"/>
+<circle cx="278" cy="204" r="5"/><circle cx="327" cy="238" r="5"/><circle cx="384" cy="254" r="6"/><circle cx="433" cy="248" r="4"/><circle cx="489" cy="222" r="5"/><circle cx="529" cy="181" r="6"/>
 </g>
-<g transform="translate(1080 143)">
- <text x="0" y="15" font-size="17" font-weight="850" fill="#4e5171">04 · RAG CHATBOT</text>
- <path d="M9 43h88l19 18v85H9Z" fill="#fcf9ed" stroke="#7d8d98" stroke-width="2"/><path d="M97 43v18h19" fill="none" stroke="#7d8d98" stroke-width="2"/>
- <g stroke="#7d8d98" stroke-width="2.5"><path d="M22 70h66M22 81h66M22 92h45"/></g><rect x="19" y="106" width="79" height="26" rx="3" fill="#c4e3c4" stroke="#629b7c"/><text x="58.5" y="122" text-anchor="middle" font-size="12" fill="#386d57" font-weight="700">CHUNK</text>
- <path d="M117 100h27m-7-6 7 6-7 6" fill="none" stroke="#795b98" stroke-width="2"/>
- <g transform="translate(148 48)"><ellipse cx="46" cy="14" rx="46" ry="12" fill="#c4cced" stroke="#717cb0"/><path d="M0 14v54c0 16 92 16 92 0V14" fill="#d5dcf3" stroke="#717cb0"/><ellipse cx="46" cy="68" rx="46" ry="12" fill="#d5dcf3" stroke="#717cb0"/><ellipse cx="46" cy="38" rx="46" ry="12" fill="none" stroke="#9da8c7"/><text x="46" y="46" text-anchor="middle" font-size="14" font-weight="800" fill="#525899">FAISS</text></g>
- <path d="M194 129v28h-56m8-6-8 6 8 6" fill="none" stroke="#795b98" stroke-width="2"/>
- <rect x="7" y="144" width="126" height="42" rx="10" fill="#ece7f3" stroke="#8e77ac"/><path d="M18 186l4 11 12-11" fill="#ece7f3" stroke="#8e77ac"/><text x="70" y="169" text-anchor="middle" font-size="13" font-weight="750" fill="#5f4d84">CITED ANSWER</text>
- <text x="8" y="222" font-size="14" fill="#585d75" font-style="italic">Chunks → embeddings → retrieval</text>
+<g fill="#f9eaff" opacity=".45"><circle cx="100" cy="73" r="1.6"/><circle cx="163" cy="41" r="1.8"/><circle cx="225" cy="21" r="1.6"/><circle cx="300" cy="27" r="2"/><circle cx="410" cy="36" r="1.8"/><circle cx="533" cy="46" r="1.6"/><circle cx="578" cy="129" r="2.1"/><circle cx="538" cy="251" r="1.5"/><circle cx="391" cy="285" r="1.8"/><circle cx="214" cy="285" r="1.3"/></g>
 </g>
+<g font-family="system-ui,Arial,sans-serif">
+<text x="635" y="128" font-size="61" font-weight="800" letter-spacing="-2.7" fill="#f6f3ff">Deep Learning</text>
+<text x="635" y="193" font-size="80" font-weight="850" letter-spacing="-3.2" fill="#bcabfa">Lab</text>
+<text x="640" y="239" fill="#d0daf0" font-size="23">Explore how neural networks learn.</text>
 </g>
-<!-- notebook tabs and binding -->
-<g font-family="system-ui,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle"><rect x="90" y="376" width="132" height="25" rx="5" fill="#9f91d4"/><text x="156" y="393" fill="#28243a">NOTEBOOKS</text><rect x="233" y="376" width="115" height="25" rx="5" fill="#b2d6c3"/><text x="290" y="393" fill="#2a5a48">OUTPUTS</text><rect x="359" y="376" width="112" height="25" rx="5" fill="#f0cf9c"/><text x="415" y="393" fill="#705638">MANUALS</text></g>
-<g stroke="#807b85" stroke-width="3.2" fill="none"><path d="M706 147q14 8 28 0M706 203q14 8 28 0M706 259q14 8 28 0M706 315q14 8 28 0"/></g>
 </svg>
