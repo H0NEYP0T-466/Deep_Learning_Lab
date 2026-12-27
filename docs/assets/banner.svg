@@ -1,17 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Deep Learning Lab</title><desc id="desc">A two-layer network connects feature inputs to a curved decision boundary on interleaved points, illustrating experiments with neural networks and nonlinearity.</desc>
-<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#25203e"/><stop offset="1" stop-color="#14263b"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#adc2de" stroke-opacity=".13" fill="none"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#625a90"/>
-<g font-family="system-ui,Arial,sans-serif"><text x="49" y="61" fill="#e9b1f9" font-size="16" font-weight="700" letter-spacing="4">TENSORFLOW  /  KERAS  /  NOTEBOOKS</text>
-<text x="44" y="142" fill="#f5f3ff" font-size="66" font-weight="760" letter-spacing="-2.5">Deep Learning</text><text x="46" y="208" fill="#c1afff" font-size="65" font-weight="760" letter-spacing="-2">Lab</text><text x="50" y="250" fill="#cad4ea" font-size="22">Train, inspect and understand neural networks.</text>
-<g transform="translate(664 56)" stroke="#acabd8" stroke-opacity=".42" stroke-width="1.5">
-<path d="M0 43 82 8M0 43l82 59M0 43l82 153M0 152 82 8M0 152l82-50M0 152l82 44M82 8l82 89M82 102l82-5M82 196l82-99" fill="none"/>
-<g fill="#8da1f2" stroke="#b9d1f6" stroke-opacity="1"><circle cy="43" r="10"/><circle cy="152" r="10"/></g>
-<g fill="#b99cf2" stroke="#f1c5fa" stroke-opacity="1"><circle cx="82" cy="8" r="13"/><circle cx="82" cy="102" r="13"/><circle cx="82" cy="196" r="13"/></g><circle cx="164" cy="97" r="16" fill="#7fe5ca" stroke="#d2fff0" stroke-opacity="1"/>
-<path d="M185 97h21m-7-6 7 6-7 6" fill="none" stroke="#90e4c9" stroke-width="2.5" stroke-opacity="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" width="1440" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Deep Learning Lab · Executed notebooks and experiments</title><desc id="desc">An illustrated open lab notebook with handwritten forward-propagation calculations, a convolution and pooling example based on the lab topics, a two-moons nonlinear decision boundary and a document retrieval diagram. Graphs are conceptual illustrations rather than reported measurements.</desc>
+<defs>
+<pattern id="papergrid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#b9d1ce" stroke-width=".7"/></pattern>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffcf0"/><stop offset="1" stop-color="#f3efdf"/></linearGradient>
+<linearGradient id="spine"><stop stop-color="#b1a18a" stop-opacity=".2"/><stop offset=".5" stop-color="#aa9f8a" stop-opacity=".8"/><stop offset="1" stop-color="#b1a18a" stop-opacity=".2"/></linearGradient>
+</defs>
+<rect width="1440" height="420" rx="22" fill="#3c394c"/>
+<!-- Open, bound research notebook; not the same dark hero pattern -->
+<path d="M32 39Q361 1 720 39q359-38 688 0v345q-329-27-688 8Q360 357 32 384Z" fill="#211e2e" opacity=".65"/>
+<path d="M48 24Q384 0 720 31v359Q384 356 48 381Z" fill="url(#paper)" stroke="#bfb59e" stroke-width="2"/>
+<path d="M720 31Q1056 0 1392 24v357q-336-25-672 9Z" fill="url(#paper)" stroke="#bfb59e" stroke-width="2"/>
+<path d="M707 31Q720 35 733 31v356q-13 5-26 0Z" fill="url(#spine)"/>
+<path d="M48 120H705V349H48ZM735 120h657v229H735Z" fill="url(#papergrid)" opacity=".72"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#29253b">
+<text x="720" y="81" font-weight="900" font-size="54" letter-spacing="-1.5" text-anchor="middle">Deep Learning Lab</text>
+<text x="720" y="111" font-size="17" font-weight="720" text-anchor="middle" fill="#635589" letter-spacing="2.2">12 EXECUTED TASKS · TENSORFLOW &amp; KERAS · KAGGLE / COLAB</text>
+<!-- left notebook: grounded forward pass and convolution -->
+<g transform="translate(78 143)">
+ <text x="0" y="15" font-size="17" font-weight="800" fill="#4e5171">01 · FORWARD PROPAGATION</text>
+ <g transform="translate(26 35)" stroke="#988eb4" stroke-width="1.7" fill="none"><path d="M0 31l84-26M0 31l84 48M0 105l84-100M0 105l84-26M84 5l84 63M84 79l84-11"/></g>
+ <g fill="#7971b6" stroke="#514b91" stroke-width="1.4"><circle cx="26" cy="66" r="15"/><circle cx="26" cy="140" r="15"/></g>
+ <g fill="#ad9bd4" stroke="#6652a1" stroke-width="1.4"><circle cx="110" cy="40" r="17"/><circle cx="110" cy="114" r="17"/></g>
+ <circle cx="194" cy="103" r="20" fill="#54a890" stroke="#366e62" stroke-width="2"/>
+ <text x="26" y="70" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">x₁</text><text x="26" y="144" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">x₂</text><text x="110" y="44" text-anchor="middle" font-size="11" fill="#fff">h₁</text><text x="110" y="118" text-anchor="middle" font-size="11" fill="#fff">h₂</text><text x="194" y="108" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">ŷ</text>
+ <path d="M0 174h219" stroke="#998eb8" stroke-width="1.3" stroke-dasharray="4 3"/>
+ <text x="0" y="194" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#5c5284">z = Wx + b</text><text x="0" y="219" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#5c5284">a = σ(z)</text>
 </g>
-<g transform="translate(885 40)"><rect width="270" height="220" rx="12" fill="#101827" stroke="#65728a"/><rect x="13" y="12" width="244" height="174" rx="5" fill="url(#grid)"/><path d="M18 157 C50 25 116 15 146 60S187 153 252 73" fill="none" stroke="#f9d1f6" stroke-width="2.5" stroke-dasharray="6 5"/>
-<g fill="#a9a6ff"><circle cx="36" cy="113" r="4"/><circle cx="43" cy="92" r="4"/><circle cx="54" cy="76" r="4"/><circle cx="67" cy="57" r="4"/><circle cx="81" cy="50" r="4"/><circle cx="96" cy="42" r="4"/><circle cx="114" cy="45" r="4"/><circle cx="128" cy="55" r="4"/><circle cx="143" cy="73" r="4"/><circle cx="151" cy="93" r="4"/></g>
-<g fill="#83e2b9"><circle cx="97" cy="104" r="4"/><circle cx="111" cy="125" r="4"/><circle cx="127" cy="140" r="4"/><circle cx="145" cy="148" r="4"/><circle cx="163" cy="148" r="4"/><circle cx="179" cy="143" r="4"/><circle cx="195" cy="132" r="4"/><circle cx="210" cy="117" r="4"/><circle cx="223" cy="101" r="4"/><circle cx="234" cy="82" r="4"/></g>
-<text x="135" y="207" font-size="15" fill="#d7d8ff" text-anchor="middle" font-weight="650">ILLUSTRATIVE BOUNDARY</text></g>
-</g></svg>
+<g transform="translate(348 143)">
+ <text x="0" y="15" font-size="17" font-weight="850" fill="#4e5171">02 · CONVOLUTION &amp; POOLING</text>
+ <g transform="translate(8 41)" stroke="#758b9c" stroke-width="1.2">
+  <rect width="128" height="128" fill="#e5ebe4"/><path d="M32 0v128M64 0v128M96 0v128M0 32h128M0 64h128M0 96h128"/><rect x="32" y="32" width="64" height="64" fill="#d4b6e8" fill-opacity=".7" stroke="#7b4f9a" stroke-width="3"/>
+  <g fill="#54606e" text-anchor="middle" stroke="none" font-family="ui-monospace,monospace" font-size="12"><text x="16" y="20">1</text><text x="48" y="20">2</text><text x="80" y="20">0</text><text x="112" y="20">3</text><text x="16" y="52">6</text><text x="48" y="52">2</text><text x="80" y="52">5</text><text x="112" y="52">1</text><text x="16" y="84">4</text><text x="48" y="84">8</text><text x="80" y="84">9</text><text x="112" y="84">5</text><text x="16" y="116">0</text><text x="48" y="116">4</text><text x="80" y="116">3</text><text x="112" y="116">7</text></g>
+ </g>
+ <path d="M147 105h66m-9-7 9 7-9 7" fill="none" stroke="#7b4f9a" stroke-width="2.5" stroke-linejoin="round"/>
+ <g transform="translate(228 75)"><rect width="68" height="68" fill="#e7f0df" stroke="#558c70" stroke-width="2"/><path d="M34 0v68M0 34h68" stroke="#558c70"/><g text-anchor="middle" font-family="ui-monospace,monospace" font-size="15" fill="#2e674e"><text x="17" y="23">6</text><text x="51" y="23">5</text><text x="17" y="57">8</text><text x="51" y="57">9</text></g></g>
+ <text x="9" y="190" font-size="13" font-weight="750" fill="#555e70">INPUT WINDOW</text><text x="228" y="163" font-size="13" font-weight="750" fill="#397258">MAX POOL</text>
+ <text x="0" y="217" fill="#685780" font-family="Georgia,serif" font-size="17" font-style="italic">Hand calculation ↔ TensorFlow</text>
+</g>
+<!-- right notebook: conceptual two moon plot and retrieval -->
+<g transform="translate(752 140)">
+ <text x="0" y="18" font-size="17" font-weight="850" fill="#4e5171">03 · TWO-MOONS BOUNDARY</text>
+ <g transform="translate(7 38)">
+ <rect width="282" height="166" rx="4" fill="#fffdf3" stroke="#c1beb4"/>
+ <path d="M23 10v135h245" fill="none" stroke="#817e8a" stroke-width="1.5"/>
+ <path d="M27 113Q45 18 108 26t51 66q1 34 29 29 42-6 78-68" fill="none" stroke="#7852a2" stroke-width="2.4" stroke-dasharray="5 4"/>
+ <g fill="#8170bc"><circle cx="38" cy="99" r="4.5"/><circle cx="49" cy="81" r="4.5"/><circle cx="57" cy="64" r="4.5"/><circle cx="71" cy="50" r="4.5"/><circle cx="89" cy="43" r="4.5"/><circle cx="108" cy="41" r="4.5"/><circle cx="123" cy="49" r="4.5"/><circle cx="134" cy="67" r="4.5"/><circle cx="143" cy="85" r="4.5"/></g>
+ <g fill="#2b9c79"><circle cx="113" cy="101" r="4.5"/><circle cx="128" cy="113" r="4.5"/><circle cx="147" cy="128" r="4.5"/><circle cx="169" cy="135" r="4.5"/><circle cx="192" cy="129" r="4.5"/><circle cx="212" cy="117" r="4.5"/><circle cx="228" cy="102" r="4.5"/><circle cx="242" cy="83" r="4.5"/></g>
+ </g><text x="7" y="226" font-size="13" fill="#74658c" font-style="italic">Two moons · conceptual illustration</text>
+</g>
+<g transform="translate(1080 143)">
+ <text x="0" y="15" font-size="17" font-weight="850" fill="#4e5171">04 · RAG CHATBOT</text>
+ <path d="M9 43h88l19 18v85H9Z" fill="#fcf9ed" stroke="#7d8d98" stroke-width="2"/><path d="M97 43v18h19" fill="none" stroke="#7d8d98" stroke-width="2"/>
+ <g stroke="#7d8d98" stroke-width="2.5"><path d="M22 70h66M22 81h66M22 92h45"/></g><rect x="19" y="106" width="79" height="26" rx="3" fill="#c4e3c4" stroke="#629b7c"/><text x="58.5" y="122" text-anchor="middle" font-size="12" fill="#386d57" font-weight="700">CHUNK</text>
+ <path d="M117 100h27m-7-6 7 6-7 6" fill="none" stroke="#795b98" stroke-width="2"/>
+ <g transform="translate(148 48)"><ellipse cx="46" cy="14" rx="46" ry="12" fill="#c4cced" stroke="#717cb0"/><path d="M0 14v54c0 16 92 16 92 0V14" fill="#d5dcf3" stroke="#717cb0"/><ellipse cx="46" cy="68" rx="46" ry="12" fill="#d5dcf3" stroke="#717cb0"/><ellipse cx="46" cy="38" rx="46" ry="12" fill="none" stroke="#9da8c7"/><text x="46" y="46" text-anchor="middle" font-size="14" font-weight="800" fill="#525899">FAISS</text></g>
+ <path d="M194 129v28h-56m8-6-8 6 8 6" fill="none" stroke="#795b98" stroke-width="2"/>
+ <rect x="7" y="144" width="126" height="42" rx="10" fill="#ece7f3" stroke="#8e77ac"/><path d="M18 186l4 11 12-11" fill="#ece7f3" stroke="#8e77ac"/><text x="70" y="169" text-anchor="middle" font-size="13" font-weight="750" fill="#5f4d84">CITED ANSWER</text>
+ <text x="8" y="222" font-size="14" fill="#585d75" font-style="italic">Chunks → embeddings → retrieval</text>
+</g>
+</g>
+<!-- notebook tabs and binding -->
+<g font-family="system-ui,Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle"><rect x="90" y="376" width="132" height="25" rx="5" fill="#9f91d4"/><text x="156" y="393" fill="#28243a">NOTEBOOKS</text><rect x="233" y="376" width="115" height="25" rx="5" fill="#b2d6c3"/><text x="290" y="393" fill="#2a5a48">OUTPUTS</text><rect x="359" y="376" width="112" height="25" rx="5" fill="#f0cf9c"/><text x="415" y="393" fill="#705638">MANUALS</text></g>
+<g stroke="#807b85" stroke-width="3.2" fill="none"><path d="M706 147q14 8 28 0M706 203q14 8 28 0M706 259q14 8 28 0M706 315q14 8 28 0"/></g>
+</svg>
