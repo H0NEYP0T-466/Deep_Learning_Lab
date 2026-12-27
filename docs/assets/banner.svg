@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Deep Learning Lab</title><desc id="desc">A two-layer network connects feature inputs to a curved decision boundary on interleaved points, illustrating experiments with neural networks and nonlinearity.</desc>
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#25203e"/><stop offset="1" stop-color="#14263b"/></linearGradient><pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" stroke="#adc2de" stroke-opacity=".13" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="298" rx="22" fill="url(#bg)" stroke="#625a90"/>
+<g font-family="system-ui,Arial,sans-serif"><text x="49" y="61" fill="#e9b1f9" font-size="16" font-weight="700" letter-spacing="4">TENSORFLOW  /  KERAS  /  NOTEBOOKS</text>
+<text x="44" y="142" fill="#f5f3ff" font-size="66" font-weight="760" letter-spacing="-2.5">Deep Learning</text><text x="46" y="208" fill="#c1afff" font-size="65" font-weight="760" letter-spacing="-2">Lab</text><text x="50" y="250" fill="#cad4ea" font-size="22">Train, inspect and understand neural networks.</text>
+<g transform="translate(664 56)" stroke="#acabd8" stroke-opacity=".42" stroke-width="1.5">
+<path d="M0 43 82 8M0 43l82 59M0 43l82 153M0 152 82 8M0 152l82-50M0 152l82 44M82 8l82 89M82 102l82-5M82 196l82-99" fill="none"/>
+<g fill="#8da1f2" stroke="#b9d1f6" stroke-opacity="1"><circle cy="43" r="10"/><circle cy="152" r="10"/></g>
+<g fill="#b99cf2" stroke="#f1c5fa" stroke-opacity="1"><circle cx="82" cy="8" r="13"/><circle cx="82" cy="102" r="13"/><circle cx="82" cy="196" r="13"/></g><circle cx="164" cy="97" r="16" fill="#7fe5ca" stroke="#d2fff0" stroke-opacity="1"/>
+<path d="M185 97h21m-7-6 7 6-7 6" fill="none" stroke="#90e4c9" stroke-width="2.5" stroke-opacity="1"/>
+</g>
+<g transform="translate(885 40)"><rect width="270" height="220" rx="12" fill="#101827" stroke="#65728a"/><rect x="13" y="12" width="244" height="174" rx="5" fill="url(#grid)"/><path d="M18 157 C50 25 116 15 146 60S187 153 252 73" fill="none" stroke="#f9d1f6" stroke-width="2.5" stroke-dasharray="6 5"/>
+<g fill="#a9a6ff"><circle cx="36" cy="113" r="4"/><circle cx="43" cy="92" r="4"/><circle cx="54" cy="76" r="4"/><circle cx="67" cy="57" r="4"/><circle cx="81" cy="50" r="4"/><circle cx="96" cy="42" r="4"/><circle cx="114" cy="45" r="4"/><circle cx="128" cy="55" r="4"/><circle cx="143" cy="73" r="4"/><circle cx="151" cy="93" r="4"/></g>
+<g fill="#83e2b9"><circle cx="97" cy="104" r="4"/><circle cx="111" cy="125" r="4"/><circle cx="127" cy="140" r="4"/><circle cx="145" cy="148" r="4"/><circle cx="163" cy="148" r="4"/><circle cx="179" cy="143" r="4"/><circle cx="195" cy="132" r="4"/><circle cx="210" cy="117" r="4"/><circle cx="223" cy="101" r="4"/><circle cx="234" cy="82" r="4"/></g>
+<text x="135" y="207" font-size="15" fill="#d7d8ff" text-anchor="middle" font-weight="650">ILLUSTRATIVE BOUNDARY</text></g>
+</g></svg>
