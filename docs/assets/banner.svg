@@ -1,52 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Deep Learning Lab</title><desc id="desc">Two luminous crescent-shaped particle streams weave into a single folded translucent surface, an artistic reference to the lab's nonlinear two-moons learning experiment rather than a data plot.</desc>
-<defs>
-<radialGradient id="background" cx="34%" cy="53%" r="81%"><stop stop-color="#32264d"/><stop offset=".43" stop-color="#181d35"/><stop offset=".83" stop-color="#121925"/><stop offset="1" stop-color="#0c1520"/></radialGradient>
-<linearGradient id="silk" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#efd4ff" stop-opacity=".82"/><stop offset=".34" stop-color="#ad96e0" stop-opacity=".35"/><stop offset=".61" stop-color="#5e93b8" stop-opacity=".22"/><stop offset="1" stop-color="#8af4cb" stop-opacity=".8"/></linearGradient>
-<linearGradient id="lav" x2="1" y2=".8"><stop stop-color="#fbebff"/><stop offset=".28" stop-color="#bfa5ff"/><stop offset=".75" stop-color="#725bbb"/><stop offset="1" stop-color="#4b5880"/></linearGradient>
-<linearGradient id="mint" x2="1" y2="1"><stop stop-color="#aafbe0"/><stop offset=".35" stop-color="#61dabb"/><stop offset=".75" stop-color="#2d827b"/><stop offset="1" stop-color="#184d62"/></linearGradient>
-<radialGradient id="mist"><stop stop-color="#b19af6" stop-opacity=".34"/><stop offset="1" stop-color="#b19af6" stop-opacity="0"/></radialGradient>
-<radialGradient id="pointA"><stop stop-color="#fff9ff"/><stop offset=".55" stop-color="#c3aafa"/><stop offset="1" stop-color="#a18be5" stop-opacity="0"/></radialGradient>
-<radialGradient id="pointB"><stop stop-color="#edfff4"/><stop offset=".55" stop-color="#80ead0"/><stop offset="1" stop-color="#52bfa6" stop-opacity="0"/></radialGradient>
-</defs>
-<rect width="1200" height="300" rx="20" fill="url(#background)"/><ellipse cx="375" cy="150" rx="360" ry="169" fill="url(#mist)"/>
-<!-- A folded translucent surface and two crescent streams are one sculptural motif -->
-<g transform="translate(4 -4)">
-<path d="M62 234C155 307 318 245 366 166S456 38 587 64c-70 4-136 60-178 150S170 306 62 234Z" fill="#203e53" opacity=".7"/>
-<path d="M77 219C123 272 211 270 270 232C322 199 319 135 382 100C443 65 520 44 584 81C513 41 428 127 418 174C397 271 213 299 77 219Z" fill="url(#silk)" stroke="#a9d5e7" stroke-opacity=".45"/>
-<path d="M60 194C106 245 187 240 241 200C312 148 330 91 396 72C461 53 526 70 561 113C528 66 460 40 385 59C316 76 283 144 242 187C185 247 107 244 60 194Z" fill="#a595df" opacity=".24"/>
-<g fill="none" stroke="#d5cdfa" stroke-opacity=".35" stroke-width="1.3">
-<path d="M77 219C174 286 335 266 373 151S506 39 584 81"/>
-<path d="M90 231C181 285 333 270 384 152S504 60 572 84"/>
-<path d="M106 245C199 291 349 263 395 152S511 66 558 86"/>
-<path d="M124 254C229 294 355 259 403 156S512 75 540 92"/>
-<path d="M145 262C251 294 360 248 410 162S507 87 523 99"/>
-<path d="M171 266C270 288 373 249 417 170S497 100 507 109"/>
-<path d="M213 270C291 280 381 241 419 184S484 114 493 122"/>
-<path d="M248 267C325 268 390 226 417 201"/>
-<path d="M273 227q23 43 54 34M297 198q29 48 65 43M319 166q29 48 59 44M343 140q28 49 53 36M372 111q21 47 42 43M404 88q12 37 28 38M447 71q1 31 16 33M486 62q-2 26 7 31M525 65q-3 15 2 21" stroke="#b8e9e3" stroke-opacity=".35"/>
-</g>
-<!-- Crescent one, articulated luminous strands and individually placed particles -->
-<path d="M100 177C99 87 190 30 275 48S401 119 372 171C379 112 304 61 231 77S113 138 100 177Z" fill="url(#lav)" opacity=".82"/>
-<path d="M95 172C94 99 169 42 241 50c83 9 140 61 135 108" fill="none" stroke="#eedcff" stroke-width="2" stroke-linecap="round"/>
-<path d="M107 164C122 96 185 61 241 69c64 8 109 33 126 74" fill="none" stroke="#d9c4fd" stroke-opacity=".65" stroke-width="1.4"/>
-<g fill="url(#pointA)">
-<circle cx="111" cy="151" r="11"/><circle cx="124" cy="119" r="10"/><circle cx="147" cy="95" r="9"/><circle cx="175" cy="77" r="10"/><circle cx="204" cy="65" r="11"/><circle cx="235" cy="63" r="9"/><circle cx="269" cy="70" r="11"/><circle cx="299" cy="82" r="10"/><circle cx="328" cy="100" r="11"/><circle cx="351" cy="122" r="8"/><circle cx="369" cy="148" r="10"/>
-<circle cx="92" cy="134" r="5"/><circle cx="136" cy="66" r="5"/><circle cx="188" cy="45" r="6"/><circle cx="230" cy="38" r="4"/><circle cx="289" cy="53" r="5"/><circle cx="337" cy="76" r="6"/><circle cx="384" cy="124" r="5"/>
-</g>
-<!-- Crescent two, complementing the first in the same intertwined sculpture -->
-<path d="M258 146C279 229 365 260 443 231S547 143 515 93C541 170 459 216 390 202S295 176 258 146Z" fill="url(#mint)" opacity=".85"/>
-<path d="M256 148C283 230 370 253 442 224c58-24 89-71 78-130" fill="none" stroke="#bafce4" stroke-width="2.4" stroke-linecap="round"/>
-<path d="M278 154C305 208 373 230 435 209c53-17 78-55 80-89" fill="none" stroke="#c9ffee" stroke-opacity=".57" stroke-width="1.4"/>
-<g fill="url(#pointB)">
-<circle cx="274" cy="169" r="11"/><circle cx="293" cy="191" r="10"/><circle cx="325" cy="211" r="9"/><circle cx="357" cy="224" r="10"/><circle cx="391" cy="230" r="11"/><circle cx="425" cy="227" r="10"/><circle cx="456" cy="215" r="11"/><circle cx="480" cy="198" r="10"/><circle cx="500" cy="173" r="11"/><circle cx="514" cy="142" r="8"/><circle cx="517" cy="111" r="10"/>
-<circle cx="278" cy="204" r="5"/><circle cx="327" cy="238" r="5"/><circle cx="384" cy="254" r="6"/><circle cx="433" cy="248" r="4"/><circle cx="489" cy="222" r="5"/><circle cx="529" cy="181" r="6"/>
-</g>
-<g fill="#f9eaff" opacity=".45"><circle cx="100" cy="73" r="1.6"/><circle cx="163" cy="41" r="1.8"/><circle cx="225" cy="21" r="1.6"/><circle cx="300" cy="27" r="2"/><circle cx="410" cy="36" r="1.8"/><circle cx="533" cy="46" r="1.6"/><circle cx="578" cy="129" r="2.1"/><circle cx="538" cy="251" r="1.5"/><circle cx="391" cy="285" r="1.8"/><circle cx="214" cy="285" r="1.3"/></g>
-</g>
-<g font-family="system-ui,Arial,sans-serif">
-<text x="635" y="128" font-size="61" font-weight="800" letter-spacing="-2.7" fill="#f6f3ff">Deep Learning</text>
-<text x="635" y="193" font-size="80" font-weight="850" letter-spacing="-3.2" fill="#bcabfa">Lab</text>
-<text x="640" y="239" fill="#d0daf0" font-size="23">Explore how neural networks learn.</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Deep Learning Lab</title><desc>A nonlinear decision boundary separates two interlocking crescents in Lab 02.</desc>
+<path fill="#141735" d="M0 0h1200v300H0z"/>
+<text x="42" y="143" font-family="Arial,sans-serif" font-size="70" font-weight="bold" letter-spacing="-3" fill="white">Deep Learning Lab</text>
+<text x="46" y="207" font-family="Arial,sans-serif" font-size="30" fill="#bcc8ff">Two moons and a nonlinear boundary</text>
+<g fill="none" stroke-linecap="round">
+<path d="M712 180A125 125 0 0 1 962 180" stroke="#77e6ec" stroke-width="22" stroke-dasharray="1 35"/>
+<path d="M825 120A125 125 0 0 0 1075 120" stroke="#ff9e6c" stroke-width="22" stroke-dasharray="1 35"/>
+<path d="M751 271C729 43 908 56 901 155S1061 223 1030 32" stroke="#fff" stroke-width="4" stroke-dasharray="9 10"/>
+</g></svg>
